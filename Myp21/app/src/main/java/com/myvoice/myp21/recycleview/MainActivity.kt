@@ -1,4 +1,4 @@
-package com.myvoice.myp21
+package com.myvoice.myp21.recycleview
 
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
